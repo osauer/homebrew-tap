@@ -1,26 +1,26 @@
 class Canary < Formula
   desc "Local Interactive Brokers (IBKR) MCP server, risk-desk CLI and daemon"
   homepage "https://osauer.dev/canary/"
-  version "4.6.4"
+  version "5.0.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/osauer/canary/releases/download/v#{version}/canary-v#{version}-darwin-arm64.tar.gz"
-      sha256 "b5653ae316bf5ed78857676ff32f202bfd1f1521e6b08f77384dc554ece1f7f3"
+      sha256 "ca93c137a9084f4a3534372b6d162dca80644c05fa97c0ef97af9fad62bb5717"
     else
       url "https://github.com/osauer/canary/releases/download/v#{version}/canary-v#{version}-darwin-amd64.tar.gz"
-      sha256 "f499d4b4a2f3f1185b4c208f9469479fd016d3a1e2c04885e2e32899b54b01b8"
+      sha256 "14870c68c7a67128b6b47553ec9128dfad9258aa6b622f2cc3a6b7d93a7d9273"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/osauer/canary/releases/download/v#{version}/canary-v#{version}-linux-arm64.tar.gz"
-      sha256 "540fd2b27c7d44339f76ededa99c7b1678b716ba6a944ed73ac41b2945b69732"
+      sha256 "568090b05b94cf5ea7f56da203cd71d98a22496bb6b76d6c51e1cda3691d33c6"
     else
       url "https://github.com/osauer/canary/releases/download/v#{version}/canary-v#{version}-linux-amd64.tar.gz"
-      sha256 "43a63dedae439319a628ec766130412a3b2d19d3f0437300f35edb12b5dda8b5"
+      sha256 "dd2ecdda1dadd3970384e3364f3eae25b2ede2d644206eaae1a1cc9e5496743a"
     end
   end
 
